@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Fusion Institute</title>
+</head>
+<body style="background-color: rgb(20, 20, 47); color: white;">
+
+  <!-- Header (same as homepage) -->
+  <header style="background: linear-gradient(to right, rgb(13, 13, 91), rgb(4, 4, 84)); padding: 20px; text-align:left; border-radius:2px;">
+    <div>
+      <a href="fusion.html" style="text-decoration: none;">
+        <span style="font-size: 40px; margin-right: 12px;">👩🏻‍💻</span>
+        <span style="color: lightgrey; font-size: 28px; font-weight: bold;">
+          FUSION INSTITUTE OF COMPUTER TECHNOLOGY
+        </span>
+      </a>
+    </div>
+    <br><br>
+    <nav style="padding: 8px 10px; border-radius: 12px; text-align: right;">
+      <a href="fusion.html" style="text-decoration: none; color: white; margin: 0 10px; font-weight: bold;">HOME</a>
+      <a href="about.html" style="text-decoration: none; color: white; margin: 0 10px; font-weight: bold;">ABOUT</a>
+      <a href="courses.html" style="text-decoration: none; color: white; margin: 0 10px; font-weight: bold;">COURSES</a>
+      <a href="addmission.html" style="text-decoration: none; color: white; margin: 0 10px; font-weight: bold;">ADDMISSION</a>
+      <a href="contact.html" style="text-decoration: none; color: white; margin: 0 10px; font-weight: bold;">CONTACT</a>
+            <a href="gallery.html" style="text-decoration: none; color: white; margin: 0 10px; font-weight: bold;">GALLERY</a>
+
+      <a href="login.html" style="text-decoration: none; color: white; margin: 0 10px; font-weight: bold; background-color: blue; padding: 6px 12px; border-radius: 6px; box-shadow: 0 2px 5px rgba(0,0,0,0.3);">LOGIN</a>
+      <a href="REGISTER.html" style="text-decoration: none; color: white; margin: 0 10px; font-weight: bold; background-color: blue; padding: 6px 12px; border-radius: 6px; box-shadow: 0 2px 5px rgba(0,0,0,0.3);">REGISTER</a>
+    </nav>
+  </header>
+
+<div style="max-width: 800px; margin: 50px auto; padding: 20px; background-color: rgba(8, 8, 87, 0.6); border: 1px solid #000000; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); font-family: Arial, sans-serif;">
+  <h2 style="text-align: center; color: white; margin-bottom: 20px;">Contact Us</h2>
+  <p style="text-align: center; font-size: 16px; color: #ffffff; margin-bottom: 30px;">
+    We're here to help you choose the right course. Call or send a message and our team will reach out.
+  </p>
+
+  <div style="font-size: 16px; color: #ffffff; line-height: 1.6;">
+    <p><span style="font-size: 20px;">📍</span> 1st Floor, Near YC College, Opposite Bus Stop, Kamathipura, Godoli, Satara</p>
+    <p><span style="font-size: 20px;">📞</span> <a href="tel:9270508352" style="color: #ffffff; text-decoration: none;">9270508352</a> / <a href="tel:9112387480" style="color: #ffffff; text-decoration: none;">9112387480</a></p>
+    <p><span style="font-size: 20px;">📧</span> <a href="mailto:fusiontechnology360@gmail.com" style="color: #ffffff; text-decoration: none;">fusiontechnology360@gmail.com</a></p>
+  </div>
+</div>
+
+<div style="max-width: 800px; margin: 40px auto; padding: 30px; background-color: rgba(8, 8, 87, 0.6); border: 1px solid #000000; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); font-family: Arial, sans-serif;">
+  <h2 style="text-align: center; color: white; margin-bottom: 25px;">Send a Message</h2>
+  
+  <form action="#" method="post" style="display: flex; flex-direction: column; gap: 20px;">
+    <!-- Name -->
+    <div style="display: flex; flex-direction: column;">
+      <label for="name" style="font-weight: bold; margin-bottom: 5px; color: white;">Name</label>
+      <input type="text" id="name" name="name" required
+             style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;" />
+    </div>
+
+    <!-- Phone -->
+    <div style="display: flex; flex-direction: column;">
+      <label for="phone" style="font-weight: bold; margin-bottom: 5px;color: white;">Phone</label>
+      <input type="tel" id="phone" name="phone" required
+             style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;" />
+    </div>
+
+    <!-- Email -->
+    <div style="display: flex; flex-direction: column;">
+      <label for="email" style="font-weight: bold; margin-bottom: 5px;color:white;">Email</label>
+      <input type="email" id="email" name="email" required
+             style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;" />
+    </div>
+
+    <!-- Course Interest -->
+    <div style="display: flex; flex-direction: column;">
+      <label for="course" style="font-weight: bold; margin-bottom: 5px;color:white;">Course Interest</label>
+      <select id="course" name="course"
+              style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
+        <option value="ai" selected>Artificial Intelligence</option>
+        <option value="web">Web Development</option>
+        <option value="data">Data Science</option>
+        <option value="cyber">Cybersecurity</option>
+      </select>
+    </div>
+
+    <!-- Message -->
+    <div style="display: flex; flex-direction: column;">
+      <label for="message" style="font-weight: bold; margin-bottom: 5px; color: white;">Message</label>
+      <textarea id="message" name="message" rows="4"
+                style="padding: 10px; border: 1px solid #ccc; border-radius: 4px;"></textarea>
+    </div>
+
+    <!-- Submit Button -->
+    <button type="submit"
+            style="padding: 12px; background-color: #003366; color: white; border: none; border-radius: 5px; font-size: 16px; cursor: pointer;"
+            onmouseover="this.style.backgroundColor='#0055aa'"
+            onmouseout="this.style.backgroundColor='#003366'">
+      Submit
+    </button>
+  </form>
+</div>
+
+  <footer style="background: linear-gradient(to right, rgb(13, 13, 91), rgb(4, 4, 84)); color: lightgrey; padding: 40px 20px; border-radius: 4px; font-family: Arial, sans-serif;">
+  <div style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px;">
+
+    <!-- Institute Info -->
+    <div style="flex: 1; min-width: 250px;">
+      <h2 style="margin-bottom: 10px;">Fusion Institute of Computer Technology</h2>
+      <p>IT Training & Software Institute</p>
+      <p>📍 1st Floor, Near YC College, Opposite Bus Stop, Kamathipura, Godoli, Satara</p>
+      <p>📞 9112387480 / 9112026629</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div style="flex: 1; min-width: 200px;">
+      <h3 style="margin-bottom: 10px;">Quick Links</h3>
+      <ul style="list-style: none; padding: 0;">
+        <li><a href="about.html" style="color: white; text-decoration: none;">About</a></li>
+        <li><a href="courses.html" style="color: white; text-decoration: none;">Courses</a></li>
+        <li><a href="addmission.html" style="color: white; text-decoration: none;">Admissions</a></li>
+        <li><a href="REGISTER.html" style="color: white; text-decoration: none;">Register</a></li>
+        <li><a href="contact.html" style="color: white; text-decoration: none;">Contact</a></li>
+                <li><a href="gallery.html" style="color: white; text-decoration: none;">Gallery</a></li>
+
+      </ul>
+    </div>
+
+    <!-- Top Courses -->
+    <div style="flex: 1; min-width: 200px;">
+      <h3 style="margin-bottom: 10px;">Top Courses</h3>
+      <ul style="list-style: none; padding: 0;">
+        <li>Artificial Intelligence</li>
+        <li>Data Science & Analytics</li>
+        <li>Python Full Stack</li>
+        <li>Cyber Security</li>
+        <li>AutoCAD (Civil/Mech)</li>
+        <li>Tally Prime</li>
+      </ul>
+    </div>
+  </div>
+
+  <hr style="margin: 30px 0; border-color: rgba(255,255,255,0.2);">
+  <p style="text-align: center; font-size: 14px;">© 2026 Fusion Institute of Computer Technology. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
